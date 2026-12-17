@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plantlife Landscaping</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    } 
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    .logo {
+      font-family: Georgia, serif;
+    }
+  </style>
+</head>
+
+<body class="m-0 bg-[#f7f5ef] text-[#24352b] text-base leading-relaxed">
+  <header class="sticky top-0 z-50 bg-[#f7f5ef]/95 border-b border-[#dfe5dc]">
+    <div class="relative max-w-[1180px] mx-auto px-7 h-[78px] flex items-center justify-between gap-6">
+      <a class="logo text-2xl font-bold tracking-wide" href="#home">PLANTLIFE</a>
+
+      <input type="checkbox" id="menu-toggle" class="peer sr-only">
+      <label for="menu-toggle"
+        class="min-[801px]:hidden w-10 h-10 flex flex-col justify-center items-center gap-[6px] cursor-pointer"
+        aria-label="Toggle navigation menu">
+        <span
+          class="w-7 h-[2px] bg-[#24352b] transition duration-300 peer-checked:translate-y-[8px] peer-checked:rotate-45"></span>
+        <span class="w-7 h-[2px] bg-[#24352b] transition duration-300 peer-checked:opacity-0"></span>
+        <span
+          class="w-7 h-[2px] bg-[#24352b] transition duration-300 peer-checked:-translate-y-[8px] peer-checked:-rotate-45"></span>
+      </label>
+
+      <nav
+        class="hidden peer-checked:flex min-[801px]:flex absolute min-[801px]:static top-[78px] left-0 right-0 min-[801px]:left-auto min-[801px]:right-auto bg-[#f7f5ef] min-[801px]:bg-transparent border-b min-[801px]:border-0 border-[#dfe5dc] shadow-md min-[801px]:shadow-none flex-col min-[801px]:flex-row items-stretch min-[801px]:items-center gap-0 min-[801px]:gap-6 text-sm px-7 py-4 min-[801px]:p-0">
+        <a class="hover:underline underline-offset-4 py-2 min-[801px]:py-0" href="#home">Home</a>
+        <a class="hover:underline underline-offset-4 py-2 min-[801px]:py-0" href="#services">Services</a>
+        <a class="hover:underline underline-offset-4 py-2 min-[801px]:py-0" href="#benefits">About</a>
+        <a class="hover:underline underline-offset-4 py-2 min-[801px]:py-0" href="#contact">Contact</a>
+        <a class="hover:underline underline-offset-4 py-2 min-[801px]:py-0" href="login.html">Login</a>
+      </nav>
+
+      <nav>
+
+        <a class="inline-block bg-[#466b4d] text-white px-[22px] py-[13px] rounded-sm font-bold tracking-wider text-[13px] hover:bg-[#35543b] transition"
+          href="#booking">GET A QUOTE</a>
+
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+    <section id="home"
+      class="min-h-[620px] grid place-items-center text-center text-white bg-[linear-gradient(90deg,rgba(29,55,36,.78),rgba(29,55,36,.28)),url('https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1800&q=85')] bg-center bg-cover px-5 py-24">
+      <div class="max-w-[1180px] mx-auto">
+        <div class="text-[#c7a86b] uppercase tracking-[.18em] text-xs font-bold">Plantlife Landscaping</div>
+        <h1 class="text-[clamp(42px,7vw,80px)] leading-[1.05] font-bold max-w-[780px] mx-auto mt-3 mb-[22px]">
+          Professional Landscaping Services</h1>
+        <p class="text-xl max-w-[620px] mx-auto mb-[30px]">Beautiful, thoughtful outdoor spaces designed and cared for
+          with passion.</p>
+        <a class="inline-block bg-white text-[#466b4d] px-[22px] py-[13px] rounded-sm font-bold tracking-wider text-[13px] hover:bg-[#e9eee6] transition"
+          href="#booking">BOOK A CONSULTATION</a>
+      </div>
+    </section>
+
+    <section id="booking" class="bg-[#dfe9dc] py-24 max-[520px]:py-[70px]">
+      <div
+        class="max-w-[1180px] mx-auto px-7 max-[520px]:px-5 grid grid-cols-[1fr_1.1fr] max-[800px]:grid-cols-1 gap-[70px] max-[800px]:gap-[35px] items-start">
+        <div>
+          <div class="text-[#c7a86b] uppercase tracking-[.18em] text-xs font-bold">Let's get started</div>
+          <h2 class="text-[clamp(32px,5vw,54px)] leading-tight font-bold mt-2 mb-5">Schedule an Intro Call</h2>
+          <p class="max-w-[650px]">Tell us about your garden, outdoor space, and goals. We’ll help shape a plan that
+            fits your home and lifestyle.</p>
+        </div>
+        <form class="bg-white p-[30px] shadow-[0_12px_35px_rgba(36,53,43,.1)]">
+          <label class="block text-[13px] font-bold mt-3 mb-1" for="name">Name</label>
+          <input class="w-full p-[13px] border border-[#cbd6c8] bg-[#fbfcfa] font-inherit" id="name" required
+            name="name">
+          <label class="block text-[13px] font-bold mt-3 mb-1" for="email">Email</label>
+          <input class="w-full p-[13px] border border-[#cbd6c8] bg-[#fbfcfa]" id="email" required type="email"
+            name="email">
+          <label class="block text-[13px] font-bold mt-3 mb-1" for="service">What can we help with?</label>
+          <select class="w-full p-[13px] border border-[#cbd6c8] bg-[#fbfcfa]" id="service" name="service">
+            <option>Lawn care and mowing</option>
+            <option>Landscape design</option>
+            <option>Garden planning</option>
+            <option>Hedges and plants</option>
+          </select>
+          <label class="block text-[13px] font-bold mt-3 mb-1" for="message">Message</label>
+          <textarea class="w-full min-h-[120px] p-[13px] border border-[#cbd6c8] bg-[#fbfcfa]" id="message"
+            name="message"></textarea>
+          <button
+            class="mt-[18px] inline-block bg-[#466b4d] text-white px-[22px] py-[13px] rounded-sm font-bold tracking-wider text-[13px] hover:bg-[#35543b] transition"
+            type="submit">SEND REQUEST</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="services" class="py-24 max-[520px]:py-[70px] text-center">
+      <div class="max-w-[1180px] mx-auto px-7 max-[520px]:px-5">
+        <div class="text-[#c7a86b] uppercase tracking-[.18em] text-xs font-bold">What we do</div>
+        <h2 class="text-[clamp(32px,5vw,54px)] leading-tight font-bold mt-2 mb-5">Our Services</h2>
+        <p class="max-w-[620px] mx-auto mb-[45px]">From regular maintenance to full garden transformations, our team
+          helps your outdoor space thrive.</p>
+        <div class="grid grid-cols-4 max-[800px]:grid-cols-2 max-[520px]:grid-cols-1 gap-[18px] text-left">
+          <article class="bg-white">
+            <img class="w-full h-[220px] object-cover" src="https://th.bing.com/th/id/OIP.vb1pZTzeGDdDUEP4jAe4qgHaDm?w=331&h=170&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+              alt="Lawn care">
+            <div class="p-5">
+              <h3 class="text-[22px] font-bold mb-2">Lawn Care &amp; Mowing</h3>
+              <p>Reliable care for a healthy, welcoming lawn.</p>
+            </div>
+          </article>
+          <article class="bg-white">
+            <img class="w-full h-[220px] object-cover"
+              src="https://images.unsplash.com/photo-1558521958-0a228e77e984?auto=format&fit=crop&w=700&q=80"
+              alt="Landscape design">
+            <div class="p-5">
+              <h3 class="text-[22px] font-bold mb-2">Landscape Design</h3>
+              <p>Outdoor layouts made for the way you live.</p>
+            </div>
+          </article>
+          <article class="bg-white">
+            <img class="w-full h-[220px] object-cover"
+              src="https://images.unsplash.com/photo-1598902108854-10e335adac99?auto=format&fit=crop&w=700&q=80"
+              alt="Garden planning">
+            <div class="p-5">
+              <h3 class="text-[22px] font-bold mb-2">Garden Planning</h3>
+              <p>Seasonal planting plans with lasting beauty.</p>
+            </div>
+          </article>
+          <article class="bg-white">
+            <img class="w-full h-[220px] object-cover"
+              src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=700&q=80"
+              alt="Hedges and plants">
+            <div class="p-5">
+              <h3 class="text-[22px] font-bold mb-2">Hedges &amp; Plants</h3>
+              <p>Thoughtful planting, pruning, and shaping.</p>
+            </div>
+          </article>
+        </div>
+        <p class="mt-[35px]"><a
+            class="inline-block bg-[#466b4d] text-white px-[22px] py-[13px] rounded-sm font-bold tracking-wider text-[13px] hover:bg-[#35543b] transition"
+            href="#services">VIEW ALL</a></p>
+      </div>
+    </section>
+
+    <section id="benefits" class="bg-[#466b4d] text-white text-center py-24 max-[520px]:py-[70px]">
+      <div class="max-w-[1180px] mx-auto px-7 max-[520px]:px-5">
+        <div class="text-[#c7a86b] uppercase tracking-[.18em] text-xs font-bold">The Plantlife promise</div>
+        <h2 class="text-[clamp(32px,5vw,54px)] leading-tight font-bold mt-2 mb-5">Why Choose Us</h2>
+        <p class="max-w-[650px] mx-auto">Skilled work, clear communication, and care for every garden we look after.</p>
+        <div class="grid grid-cols-4 max-[800px]:grid-cols-2 gap-7 mt-[45px]">
+          <div class="p-[15px]">
+            <h3 class="font-bold">On Time, Every Time</h3>
+          </div>
+          <div class="p-[15px]">
+            <h3 class="font-bold">Eco-Friendly</h3>
+          </div>
+          <div class="p-[15px]">
+            <h3 class="font-bold">Experienced Team Members</h3>
+          </div>
+          <div class="p-[15px]">
+            <h3 class="font-bold">Trusted and Insured</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 max-[520px]:py-[70px] text-center">
+      <div class="max-w-[1180px] mx-auto px-7 max-[520px]:px-5">
+        <div class="text-[#c7a86b] uppercase tracking-[.18em] text-xs font-bold">Kind words</div>
+        <h2 class="text-[clamp(32px,5vw,54px)] leading-tight font-bold mt-2 mb-5">What Our Clients Say</h2>
+        <div class="grid grid-cols-3 max-[800px]:grid-cols-1 gap-5 mt-[45px] text-left">
+          <blockquote class="bg-white p-7 border-l-4 border-[#c7a86b]">
+            <p class="italic text-lg leading-relaxed">“A thoughtful team who transformed our garden into a space we love
+              using.”</p><small class="font-bold">Kevin Schuster, Westwood Park</small>
+          </blockquote>
+          <blockquote class="bg-white p-7 border-l-4 border-[#c7a86b]">
+            <p class="italic text-lg leading-relaxed">“Professional, friendly, and careful from the first visit to the
+              final plant.”</p><small class="font-bold">Tilli Anderson, Noe Valley</small>
+          </blockquote>
+          <blockquote class="bg-white p-7 border-l-4 border-[#c7a86b]">
+            <p class="italic text-lg leading-relaxed">“The garden looks beautiful in every season. We couldn’t be
+              happier.”</p><small class="font-bold">The Jacobs Family, Pacific Heights</small>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="bg-[#e8eee5] py-24 max-[520px]:py-[70px]">
+      <div
+        class="max-w-[1180px] mx-auto px-7 max-[520px]:px-5 grid grid-cols-[1fr_1.1fr] max-[800px]:grid-cols-1 gap-[70px] max-[800px]:gap-[35px] items-start">
+        <div>
+          <div class="text-[#c7a86b] uppercase tracking-[.18em] text-xs font-bold">Say hello</div>
+          <h2 class="text-[clamp(32px,5vw,54px)] leading-tight font-bold mt-2 mb-5">Get In Touch with Plantlife</h2>
+          <p>Ready to make more of your outdoor space? We’d love to hear from you.</p>
+          <div class="mt-8 grid gap-3">
+            <p>500 Terry Francine Street, San Francisco, CA 94158</p>
+            <p>Email: info@mysite.com</p>
+            <p>Tel: 123-456-7890</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#223329] text-[#dfe9dc] py-[42px]">
+    <div class="max-w-[1180px] mx-auto px-7 max-[520px]:px-5 flex max-[800px]:block items-center justify-between gap-7">
+      <div>
+        <p>PLANTLIFE</p>
+        <p>© 2035 by Plantlife Landscaping.</p>
+        <p>Privacy Policy</p>
+        <p>Refund Policy</p>
+        <p>Terms &amp; Conditions</p>
+        <p>Accessibility Statement</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

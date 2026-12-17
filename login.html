@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLANTLIFE Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-[#f7f5ef] font-[Arial,sans-serif]">
+
+<header class="h-[78px] w-full flex justify-between items-center px-[8%] bg-[#f7f5ef] border-b border-[#dfe5dc] max-[480px]:px-[5%]">
+    <a href="index.html" class="text-[#24352b] text-[25px] font-bold no-underline tracking-[2px]">PLANTLIFE</a>
+    <a href="index.html" class="text-[#466b4d] no-underline hover:underline">Back to Home</a>
+</header>
+
+<main class="min-h-[calc(100vh-78px)] flex justify-center items-center px-[15px] py-[30px]">
+
+    <div class="bg-white w-[420px] max-w-full p-[45px_40px] rounded-xl shadow-[0_10px_35px_rgba(36,53,43,0.09)] max-[480px]:p-[35px_25px]">
+
+        <div class="text-center text-[35px] mb-[15px]">🌿</div>
+
+        <h1 class="text-center text-[#24352b] text-[29px] font-bold">Welcome Back</h1>
+        <p class="text-center text-[#888] mt-3 mb-[30px]">Sign in to continue to Plantlife</p>
+
+        <form>
+
+            <label class="block text-[#24352b] mb-[9px] text-sm font-bold">Email Address</label>
+            <input type="email" placeholder="Enter your email" required
+                class="w-full p-[14px] mb-[22px] border border-[#dfe5dc] rounded-[5px] outline-none text-sm focus:border-[#466b4d]">
+
+            <label class="block text-[#24352b] mb-[9px] text-sm font-bold">Password</label>
+            <input type="password" placeholder="Enter your password" required
+                class="w-full p-[14px] mb-[22px] border border-[#dfe5dc] rounded-[5px] outline-none text-sm focus:border-[#466b4d]">
+
+            <div class="flex justify-between items-center mb-[25px] text-xs gap-3">
+                <label class="flex items-center gap-[5px] text-[#24352b]">
+                    <input type="checkbox" class="accent-[#466b4d]">
+                    Remember me
+                </label>
+
+                <a href="#" class="text-[#466b4d] no-underline hover:underline">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="w-full p-[15px] bg-[#466b4d] text-white border-0 rounded-[5px] font-bold tracking-[1px] cursor-pointer transition-colors duration-300 hover:bg-[#35543b]">SIGN IN</button>
+
+        </form>
+
+        <p class="text-center text-[#888] text-[13px] mt-[25px]">
+            Don't have an account?
+            <a href="login.html" class="text-[#466b4d] no-underline font-bold hover:underline">Create Account</a>
+        </p>
+
+    </div>
+
+</main>
+
+</body>
+</html>
